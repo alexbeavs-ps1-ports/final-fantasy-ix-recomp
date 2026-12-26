@@ -16,7 +16,8 @@
   ],
   "start": {
     "program": ["Final_Fantasy_IX_Recompiled.exe", "Final_Fantasy_IX_Recompiled"],
-    "args": ["--disc", "{input:disc1}"]
+    "args": ["--disc", "{input:disc1}"],
+    "opens": "launcher"
   },
   "saves": ["{install}/saves"],
   "folders": {
